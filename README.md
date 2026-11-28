@@ -16,8 +16,12 @@
 `zwill` is a CLI built on [EDSL](https://github.com/expectedparrot/edsl) and
 developed by [Expected Parrot](https://www.expectedparrot.com). 
 It is a tool for developing and evaluating so-called `digital twins`. 
-Read the [survey digital-twin validation tutorial](https://expectedparrot.github.io/zwill/)
-for a worked example, or run `zwill guide` for the complete CLI walkthrough.
+**Planning a study?** Read the [agent workflow guide](zwill/guides/agent-workflow.md)
+before drafting the plan. You can read it here before installing anything, or run
+`zwill guide` if Zwill is installed. Use it to identify the held-out answers,
+fields that could reveal them, and the baselines you’ll compare. The
+[survey digital-twin validation tutorial](https://expectedparrot.github.io/zwill/)
+gives a worked example.
 
 ## Copy and paste into Codex or Claude Code
 
@@ -25,12 +29,16 @@ for a worked example, or run `zwill guide` for the complete CLI walkthrough.
 Set up Zwill and help me run an auditable survey digital-twin validation in this
 repository.
 
-Install the current Zwill and EDSL `main` branches from GitHub. If `uv` is not
-installed, first run `python -m pip install --upgrade uv`. Then install both
-CLIs as a managed tool:
+Before drafting a plan, run `zwill guide` if Zwill is installed, or read
+https://github.com/expectedparrot/zwill/blob/main/zwill/guides/agent-workflow.md
+directly. If I asked for a plan only, deliver it and stop there.
+
+For execution, install Zwill from GitHub with its compatible EDSL release. If
+`uv` is missing, first run `python -m pip install --upgrade uv`. Install both
+CLIs in the same managed environment:
 
 uv tool install --upgrade --force \
-  --with-executables-from "edsl @ git+https://github.com/expectedparrot/edsl.git@main" \
+  --with-executables-from edsl \
   "zwill @ git+https://github.com/expectedparrot/zwill.git@main"
 
 Verify that the expected command-line tools are available:
