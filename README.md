@@ -30,7 +30,7 @@ Set up Zwill and help me run an auditable survey digital-twin validation in this
 repository.
 
 Before drafting a plan, run `zwill guide` if Zwill is installed, or read
-https://github.com/expectedparrot/zwill/blob/main/zwill/guides/agent-workflow.md
+https://raw.githubusercontent.com/expectedparrot/zwill/HEAD/zwill/guides/agent-workflow.md
 directly. If I asked for a plan only, deliver it and stop there.
 
 For execution, install Zwill from GitHub with its compatible EDSL release. If
