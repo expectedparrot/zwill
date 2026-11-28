@@ -18,7 +18,7 @@ developed by [Expected Parrot](https://www.expectedparrot.com).
 It is a tool for developing and evaluating so-called `digital twins`. 
 **Planning a study?** Read the [agent workflow guide](zwill/guides/agent-workflow.md)
 before drafting the plan. You can read it here before installing anything, or run
-`zwill guide` if Zwill is installed. Use it to identify the held-out answers,
+`zwill guide` if Zwill is installed. Run `zwill next` in the project directory for the next step. Use the guide to identify the held-out answers,
 fields that could reveal them, and the baselines you’ll compare. The
 [survey digital-twin validation tutorial](https://expectedparrot.github.io/zwill/)
 gives a worked example.
